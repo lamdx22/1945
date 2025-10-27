@@ -1,0 +1,27 @@
+
+Spine_FinalEnemy_14.png
+size: 128,64
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+14
+  rotate: false
+  xy: 83, 2
+  size: 41, 59
+  orig: 41, 59
+  offset: 0, 0
+  index: -1
+14_Gun
+  rotate: false
+  xy: 2, 2
+  size: 7, 23
+  orig: 7, 23
+  offset: 0, 0
+  index: -1
+14_Wing
+  rotate: false
+  xy: 2, 27
+  size: 79, 34
+  orig: 79, 34
+  offset: 0, 0
+  index: -1

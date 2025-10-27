@@ -1,0 +1,48 @@
+
+Spine_Enemy_Balloon.png
+size: 80,48
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Body
+  rotate: false
+  xy: 2, 7
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+Eye
+  rotate: true
+  xy: 70, 21
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+Mouth
+  rotate: false
+  xy: 41, 34
+  size: 27, 12
+  orig: 27, 12
+  offset: 0, 0
+  index: -1
+Rope
+  rotate: true
+  xy: 41, 2
+  size: 7, 17
+  orig: 7, 17
+  offset: 0, 0
+  index: -1
+Stick
+  rotate: false
+  xy: 41, 11
+  size: 5, 21
+  orig: 5, 21
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 48, 23
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1

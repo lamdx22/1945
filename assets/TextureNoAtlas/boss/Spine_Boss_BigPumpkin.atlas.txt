@@ -1,0 +1,104 @@
+
+Spine_Boss_BigPumpkin.png
+size: 96,144
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Arm
+  rotate: true
+  xy: 74, 75
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+ArmTip
+  rotate: false
+  xy: 74, 43
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Back
+  rotate: false
+  xy: 2, 2
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+BackJet
+  rotate: false
+  xy: 51, 34
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+Base
+  rotate: false
+  xy: 2, 53
+  size: 70, 31
+  orig: 70, 31
+  offset: 0, 0
+  index: -1
+Eye_Light
+  rotate: false
+  xy: 74, 58
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+Gun
+  rotate: false
+  xy: 27, 26
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+Gun_Barrel
+  rotate: true
+  xy: 27, 2
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 2, 86
+  size: 70, 56
+  orig: 70, 56
+  offset: 0, 0
+  index: -1
+Mouth_Light
+  rotate: true
+  xy: 74, 94
+  size: 48, 16
+  orig: 48, 16
+  offset: 0, 0
+  index: -1
+Nose_Light
+  rotate: true
+  xy: 52, 2
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+Shoulder
+  rotate: false
+  xy: 2, 25
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+Top
+  rotate: false
+  xy: 52, 18
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+Top_BG
+  rotate: true
+  xy: 65, 2
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1

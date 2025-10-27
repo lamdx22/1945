@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a7e71d28-68f9-47c2-8c35-0dad4a90e18a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 100,
+  "height": 960,
+  "platformSettings": {},
+  "subMetas": {
+    "Map-Halloween-P": {
+      "ver": "1.0.6",
+      "uuid": "219aee18-abf8-4efb-ace3-d7e5e073c53b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a7e71d28-68f9-47c2-8c35-0dad4a90e18a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 100,
+      "height": 960,
+      "rawWidth": 100,
+      "rawHeight": 960,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "logo",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.7,
+  "sample": 10,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "2fd6235c-ef65-4b4c-86a3-7105180d69ae"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "f6eec7ba-79f7-4585-b7e9-1f062d1a508d"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "2c2511cf-3ac2-414b-aaf6-846cdbd2ba04"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "c46f82e3-1b43-4e72-a090-dbcd6ac359cd"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "177746c1-04ba-458f-96d1-3ad70a49dca3"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "fe7d12a9-4059-443b-8489-510124c6582c"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "c59236e5-5388-40f7-b873-e8f682922a43"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,55 @@
+
+Spine_FinalEnemy_7.png
+size: 128,128
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+7
+  rotate: false
+  xy: 2, 41
+  size: 117, 79
+  orig: 117, 79
+  offset: 0, 0
+  index: -1
+7_Bareel
+  rotate: false
+  xy: 121, 106
+  size: 5, 14
+  orig: 5, 14
+  offset: 0, 0
+  index: -1
+7_Fan
+  rotate: false
+  xy: 2, 16
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+7_GunBody
+  rotate: false
+  xy: 2, 2
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+7_Jet_Light
+  rotate: false
+  xy: 121, 97
+  size: 5, 7
+  orig: 5, 7
+  offset: 0, 0
+  index: -1
+7_Rope
+  rotate: false
+  xy: 27, 28
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+7_Tip
+  rotate: false
+  xy: 121, 88
+  size: 5, 7
+  orig: 5, 7
+  offset: 0, 0
+  index: -1

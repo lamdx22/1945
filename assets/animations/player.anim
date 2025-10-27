@@ -1,0 +1,49 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "player",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.5,
+  "sample": 10,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "eb740557-3b91-4b94-8934-d3564d540cd2"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "933aba63-089d-4950-9400-239592745732"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "1706166b-e136-46b8-89b5-91d830b0840a"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "9493dffe-0db9-4f44-b468-c3862f568526"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "0b35f292-f96a-4bba-80cc-0fde50439833"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

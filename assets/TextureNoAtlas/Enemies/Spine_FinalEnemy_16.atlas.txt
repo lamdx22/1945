@@ -1,0 +1,48 @@
+
+Spine_FinalEnemy_16.png
+size: 512,128
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+16
+  rotate: false
+  xy: 123, 16
+  size: 95, 104
+  orig: 95, 104
+  offset: 0, 0
+  index: -1
+16_CenterPipe
+  rotate: false
+  xy: 220, 19
+  size: 39, 25
+  orig: 39, 25
+  offset: 0, 0
+  index: -1
+16_SidePipe
+  rotate: true
+  xy: 2, 2
+  size: 12, 33
+  orig: 12, 33
+  offset: 0, 0
+  index: -1
+16_Wing
+  rotate: false
+  xy: 2, 16
+  size: 119, 104
+  orig: 119, 104
+  offset: 0, 0
+  index: -1
+16_WingBack
+  rotate: false
+  xy: 220, 46
+  size: 97, 74
+  orig: 97, 74
+  offset: 0, 0
+  index: -1
+16_WingPipe
+  rotate: false
+  xy: 319, 81
+  size: 46, 39
+  orig: 46, 39
+  offset: 0, 0
+  index: -1

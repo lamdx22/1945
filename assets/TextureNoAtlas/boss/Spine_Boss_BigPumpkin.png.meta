@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "dfb1a342-c761-4594-bf58-10135e84d58e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 96,
+  "height": 144,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Boss_BigPumpkin": {
+      "ver": "1.0.6",
+      "uuid": "012b2f45-4de1-4718-b0f9-e94358973de1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "dfb1a342-c761-4594-bf58-10135e84d58e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 3,
+      "trimY": 3,
+      "width": 90,
+      "height": 138,
+      "rawWidth": 96,
+      "rawHeight": 144,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

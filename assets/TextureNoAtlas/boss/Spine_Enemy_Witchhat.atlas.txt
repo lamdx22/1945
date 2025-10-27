@@ -1,0 +1,349 @@
+
+Spine_Enemy_Witchhat.png
+size: 284,144
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Face
+  rotate: true
+  xy: 153, 15
+  size: 41, 28
+  orig: 41, 28
+  offset: 0, 0
+  index: -1
+Hat1
+  rotate: false
+  xy: 2, 99
+  size: 62, 43
+  orig: 62, 43
+  offset: 0, 0
+  index: -1
+Hat2
+  rotate: false
+  xy: 66, 100
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+Hat3
+  rotate: false
+  xy: 2, 10
+  size: 61, 42
+  orig: 61, 42
+  offset: 0, 0
+  index: -1
+Hat4
+  rotate: false
+  xy: 130, 58
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+Hat5
+  rotate: false
+  xy: 2, 54
+  size: 62, 43
+  orig: 62, 43
+  offset: 0, 0
+  index: -1
+Hat6
+  rotate: false
+  xy: 66, 57
+  size: 62, 41
+  orig: 62, 41
+  offset: 0, 0
+  index: -1
+Hat7
+  rotate: false
+  xy: 194, 101
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+Hat8
+  rotate: false
+  xy: 130, 101
+  size: 62, 41
+  orig: 62, 41
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 193, 59
+  size: 55, 40
+  orig: 55, 40
+  offset: 0, 0
+  index: -1
+HeadHit
+  rotate: true
+  xy: 66, 7
+  size: 48, 52
+  orig: 48, 52
+  offset: 0, 0
+  index: -1
+Head_Light
+  rotate: true
+  xy: 120, 4
+  size: 51, 31
+  orig: 51, 31
+  offset: 0, 0
+  index: -1
+Jet
+  rotate: false
+  xy: 257, 115
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+Jet_BG
+  rotate: true
+  xy: 209, 3
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+Jet_Fire1
+  rotate: false
+  xy: 194, 36
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+Jet_Fire2
+  rotate: true
+  xy: 240, 36
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+Jet_Fire3
+  rotate: false
+  xy: 217, 36
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+Jet_Fire4
+  rotate: false
+  xy: 250, 59
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+Jet_Fire5
+  rotate: true
+  xy: 262, 82
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+Jet_Pipe
+  rotate: false
+  xy: 153, 2
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+Jet_SkullLight
+  rotate: false
+  xy: 262, 24
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+Jet_Tip
+  rotate: false
+  xy: 220, 6
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+WaterBubble1
+  rotate: true
+  xy: 255, 19
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+WaterBubble2
+  rotate: false
+  xy: 253, 28
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+WaterBubble3
+  rotate: false
+  xy: 274, 23
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+WaterBubble4
+  rotate: true
+  xy: 262, 15
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+WaterBubble5
+  rotate: false
+  xy: 198, 2
+  size: 9, 13
+  orig: 9, 13
+  offset: 0, 0
+  index: -1
+WaterBubble6
+  rotate: false
+  xy: 183, 15
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+WaterBubble7
+  rotate: false
+  xy: 218, 18
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+WaterBubble8
+  rotate: false
+  xy: 262, 40
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+WaterBubble9
+  rotate: false
+  xy: 198, 17
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+WaterBubble_Base1
+  rotate: false
+  xy: 262, 34
+  size: 17, 4
+  orig: 17, 4
+  offset: 0, 0
+  index: -1
+WaterBubble_Base2
+  rotate: false
+  xy: 2, 2
+  size: 19, 6
+  orig: 19, 6
+  offset: 0, 0
+  index: -1
+WaterBubble_Base3
+  rotate: false
+  xy: 236, 26
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+WaterBubble_Base4
+  rotate: true
+  xy: 250, 82
+  size: 17, 9
+  orig: 17, 9
+  offset: 0, 0
+  index: -1
+WaterBubble_Base5
+  rotate: false
+  xy: 166, 4
+  size: 19, 9
+  orig: 19, 9
+  offset: 0, 0
+  index: -1
+WaterBubble_Base6
+  rotate: true
+  xy: 273, 59
+  size: 21, 9
+  orig: 21, 9
+  offset: 0, 0
+  index: -1
+WaterBubble_Base7
+  rotate: true
+  xy: 183, 33
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+WaterBubble_Base8
+  rotate: false
+  xy: 257, 105
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall1
+  rotate: false
+  xy: 79, 2
+  size: 7, 3
+  orig: 7, 3
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall10
+  rotate: false
+  xy: 66, 2
+  size: 11, 3
+  orig: 11, 3
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall2
+  rotate: false
+  xy: 88, 2
+  size: 5, 3
+  orig: 5, 3
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall3
+  rotate: false
+  xy: 95, 2
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall4
+  rotate: false
+  xy: 274, 17
+  size: 7, 4
+  orig: 7, 4
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall5
+  rotate: false
+  xy: 55, 2
+  size: 9, 6
+  orig: 9, 6
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall6
+  rotate: true
+  xy: 187, 2
+  size: 11, 6
+  orig: 11, 6
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall7
+  rotate: false
+  xy: 40, 2
+  size: 13, 6
+  orig: 13, 6
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall8
+  rotate: false
+  xy: 23, 2
+  size: 15, 6
+  orig: 15, 6
+  offset: 0, 0
+  index: -1
+WaterBubble_BaseSmall9
+  rotate: false
+  xy: 236, 20
+  size: 17, 4
+  orig: 17, 4
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1ea78a92-5c30-48e1-b4cf-d14bfedcb84e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 64,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_FinalEnemy_3": {
+      "ver": "1.0.6",
+      "uuid": "274052c9-bc5f-4bf5-9b7c-b1d79e1d8f98",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1ea78a92-5c30-48e1-b4cf-d14bfedcb84e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -58,
+      "offsetY": 2,
+      "trimX": 3,
+      "trimY": 3,
+      "width": 134,
+      "height": 54,
+      "rawWidth": 256,
+      "rawHeight": 64,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

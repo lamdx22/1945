@@ -1,0 +1,67 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "coin",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.8,
+  "sample": 10,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "9aa2699f-bee5-4d1e-9fe6-7fb88b29c1a3"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "15d0f6da-521c-400f-978a-9e1ce31c3701"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "5b8a1cae-2201-4b1a-981b-634f99ddc26c"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "d3fad657-a6f0-4b2a-a5c2-fe4d91324c5e"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "f740ebd4-9bd9-4239-9456-397cacaaa961"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "931d701c-0cc5-456f-b675-2b600ce4e737"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "e431e81b-9edc-42cf-b0ab-6b5783bcf264"
+            }
+          },
+          {
+            "frame": 0.7,
+            "value": {
+              "__uuid__": "e1b00465-fae7-4c2f-933b-7334c3adbb45"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,90 @@
+
+Spine_EnemyNew_7_Yellow.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body 2
+  rotate: true
+  xy: 2, 2
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+Body 3
+  rotate: false
+  xy: 119, 32
+  size: 34, 30
+  orig: 34, 30
+  offset: 0, 0
+  index: -1
+Body 4
+  rotate: false
+  xy: 2, 26
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+Body 5
+  rotate: false
+  xy: 83, 27
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+Body 6
+  rotate: false
+  xy: 72, 2
+  size: 8, 23
+  orig: 8, 23
+  offset: 0, 0
+  index: -1
+Gun_small
+  rotate: true
+  xy: 209, 37
+  size: 6, 11
+  orig: 6, 11
+  offset: 0, 0
+  index: -1
+fire glow
+  rotate: false
+  xy: 82, 18
+  size: 11, 7
+  orig: 11, 7
+  offset: 0, 0
+  index: -1
+jet
+  rotate: false
+  xy: 209, 45
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+ring
+  rotate: false
+  xy: 46, 27
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+wing_1
+  rotate: false
+  xy: 155, 36
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+wing_2
+  rotate: false
+  xy: 182, 36
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+wing_3
+  rotate: true
+  xy: 46, 2
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1

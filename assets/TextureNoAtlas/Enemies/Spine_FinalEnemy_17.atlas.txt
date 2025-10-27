@@ -1,0 +1,13 @@
+
+Spine_FinalEnemy_17.png
+size: 128,64
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+17
+  rotate: false
+  xy: 2, 2
+  size: 80, 45
+  orig: 80, 45
+  offset: 0, 0
+  index: -1

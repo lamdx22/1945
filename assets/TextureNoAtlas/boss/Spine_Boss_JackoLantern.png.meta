@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "23715023-5a18-43a3-87a1-fa503e6d0479",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 152,
+  "height": 1032,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Boss_JackoLantern": {
+      "ver": "1.0.6",
+      "uuid": "5c13bf18-cc39-4e83-9d9d-56f16aeb1f8c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "23715023-5a18-43a3-87a1-fa503e6d0479",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 3,
+      "trimY": 3,
+      "width": 146,
+      "height": 1026,
+      "rawWidth": 152,
+      "rawHeight": 1032,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

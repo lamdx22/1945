@@ -1,0 +1,454 @@
+
+Spine_Enemy_Eye.png
+size: 428,80
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Body
+  rotate: false
+  xy: 40, 42
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+Eye
+  rotate: false
+  xy: 192, 19
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+EyeBG
+  rotate: false
+  xy: 245, 49
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+LidDown
+  rotate: false
+  xy: 353, 64
+  size: 32, 14
+  orig: 32, 14
+  offset: 0, 0
+  index: -1
+LidUp
+  rotate: false
+  xy: 387, 64
+  size: 32, 14
+  orig: 32, 14
+  offset: 0, 0
+  index: -1
+Lid_Left
+  rotate: true
+  xy: 226, 2
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+Lid_LineDown
+  rotate: false
+  xy: 279, 46
+  size: 32, 14
+  orig: 32, 14
+  offset: 0, 0
+  index: -1
+Lid_LineUp
+  rotate: false
+  xy: 192, 4
+  size: 32, 13
+  orig: 32, 13
+  offset: 0, 0
+  index: -1
+Lid_Right
+  rotate: true
+  xy: 279, 28
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+Main
+  rotate: false
+  xy: 40, 2
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainAppear_1
+  rotate: false
+  xy: 2, 5
+  size: 32, 3
+  orig: 32, 3
+  offset: 0, 0
+  index: -1
+MainAppear_10
+  rotate: false
+  xy: 116, 2
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainAppear_11
+  rotate: true
+  xy: 122, 42
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainAppear_12
+  rotate: false
+  xy: 154, 2
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainAppear_2
+  rotate: false
+  xy: 199, 42
+  size: 36, 9
+  orig: 36, 9
+  offset: 0, 0
+  index: -1
+MainAppear_3
+  rotate: false
+  xy: 279, 62
+  size: 36, 16
+  orig: 36, 16
+  offset: 0, 0
+  index: -1
+MainAppear_4
+  rotate: false
+  xy: 2, 10
+  size: 36, 25
+  orig: 36, 25
+  offset: 0, 0
+  index: -1
+MainAppear_5
+  rotate: true
+  xy: 199, 53
+  size: 25, 44
+  orig: 25, 44
+  offset: 0, 0
+  index: -1
+MainAppear_6
+  rotate: false
+  xy: 2, 37
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+MainAppear_7
+  rotate: true
+  xy: 162, 42
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+MainAppear_8
+  rotate: false
+  xy: 78, 2
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainAppear_9
+  rotate: true
+  xy: 82, 42
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+MainBG
+  rotate: false
+  xy: 317, 64
+  size: 34, 14
+  orig: 34, 14
+  offset: 0, 0
+  index: -1
+Pupil
+  rotate: true
+  xy: 220, 20
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+Pupil_Glow
+  rotate: false
+  xy: 240, 25
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+Tentacles0_1
+  rotate: false
+  xy: 251, 5
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_10
+  rotate: true
+  xy: 396, 52
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_11
+  rotate: false
+  xy: 416, 44
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_2
+  rotate: false
+  xy: 264, 29
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_3
+  rotate: true
+  xy: 317, 49
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_4
+  rotate: true
+  xy: 278, 12
+  size: 14, 18
+  orig: 14, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_5
+  rotate: true
+  xy: 337, 49
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+Tentacles0_6
+  rotate: false
+  xy: 265, 9
+  size: 11, 18
+  orig: 11, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_7
+  rotate: true
+  xy: 376, 52
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_8
+  rotate: true
+  xy: 356, 51
+  size: 11, 18
+  orig: 11, 18
+  offset: 0, 0
+  index: -1
+Tentacles0_9
+  rotate: false
+  xy: 304, 28
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+Tentacles1_1
+  rotate: false
+  xy: 332, 30
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_10
+  rotate: true
+  xy: 356, 2
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_11
+  rotate: true
+  xy: 375, 2
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_12
+  rotate: false
+  xy: 377, 14
+  size: 9, 18
+  orig: 9, 18
+  offset: 0, 0
+  index: -1
+Tentacles1_13
+  rotate: true
+  xy: 380, 41
+  size: 9, 18
+  orig: 9, 18
+  offset: 0, 0
+  index: -1
+Tentacles1_2
+  rotate: false
+  xy: 344, 30
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_3
+  rotate: false
+  xy: 319, 30
+  size: 11, 17
+  orig: 11, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_4
+  rotate: false
+  xy: 356, 33
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+Tentacles1_5
+  rotate: false
+  xy: 319, 12
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+Tentacles1_6
+  rotate: false
+  xy: 332, 12
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+Tentacles1_7
+  rotate: false
+  xy: 356, 14
+  size: 10, 17
+  orig: 10, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_8
+  rotate: false
+  xy: 368, 14
+  size: 7, 17
+  orig: 7, 17
+  offset: 0, 0
+  index: -1
+Tentacles1_9
+  rotate: true
+  xy: 278, 2
+  size: 8, 17
+  orig: 8, 17
+  offset: 0, 0
+  index: -1
+Tentacles2_1
+  rotate: true
+  xy: 369, 34
+  size: 15, 9
+  orig: 15, 9
+  offset: 0, 0
+  index: -1
+Tentacles2_2
+  rotate: true
+  xy: 298, 12
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+Tentacles2_3
+  rotate: false
+  xy: 297, 2
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+Tentacles2_4
+  rotate: true
+  xy: 308, 12
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+Tentacles2_5
+  rotate: false
+  xy: 314, 2
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+Tentacles2_6
+  rotate: true
+  xy: 345, 12
+  size: 16, 9
+  orig: 16, 9
+  offset: 0, 0
+  index: -1
+Tentacles2_7
+  rotate: false
+  xy: 331, 2
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+Tentacles3_1
+  rotate: false
+  xy: 400, 43
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+Tentacles3_2
+  rotate: false
+  xy: 388, 32
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+Tentacles3_3
+  rotate: false
+  xy: 400, 26
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Tentacles3_4
+  rotate: false
+  xy: 388, 15
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Tentacles3_5
+  rotate: false
+  xy: 400, 34
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+Tentacles3_6
+  rotate: false
+  xy: 388, 23
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+Tentacles3_7
+  rotate: false
+  xy: 400, 18
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Tentacles3_8
+  rotate: true
+  xy: 421, 68
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
