@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "35f3ac69-4d0c-48ab-b90c-5da83820fa47",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Gloster": {
+      "ver": "1.0.6",
+      "uuid": "a418ee37-a6d4-43dd-a3b7-f4dd746ba410",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "35f3ac69-4d0c-48ab-b90c-5da83820fa47",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -213,
+      "offsetY": 9.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 594,
+      "height": 105,
+      "rawWidth": 1024,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "af5e8890-7017-4012-ae94-cdb16c5f784b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Panavia": {
+      "ver": "1.0.6",
+      "uuid": "87a88cb3-2f70-4d7f-9dda-61d4b07b61e0",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "af5e8890-7017-4012-ae94-cdb16c5f784b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -92,
+      "offsetY": 43,
+      "trimX": 27,
+      "trimY": 26,
+      "width": 786,
+      "height": 118,
+      "rawWidth": 1024,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

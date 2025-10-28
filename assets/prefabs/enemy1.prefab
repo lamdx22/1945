@@ -107,8 +107,8 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 51,
-      "height": 50
+      "width": 123,
+      "height": 102
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -124,8 +124,8 @@
         0,
         0,
         0,
-        0,
         1,
+        6.123233995736766e-17,
         1,
         1,
         1
@@ -135,7 +135,7 @@
       "__type__": "cc.Vec3",
       "x": 0,
       "y": 0,
-      "z": 0
+      "z": 180
     },
     "_skewX": 0,
     "_skewY": 0,
@@ -158,8 +158,8 @@
       }
     ],
     "paused": false,
-    "defaultSkin": "default",
-    "defaultAnimation": "Idle",
+    "defaultSkin": "E1",
+    "defaultAnimation": "idle",
     "_preCacheMode": 0,
     "_cacheMode": 0,
     "loop": true,
@@ -170,13 +170,13 @@
     "_frameCache": null,
     "_curFrame": null,
     "_skeletonCache": null,
-    "_animationName": "Idle",
+    "_animationName": "idle",
     "_animationQueue": [],
     "_headAniInfo": null,
     "_playTimes": 0,
     "_isAniComplete": true,
     "_N$skeletonData": {
-      "__uuid__": "ff911463-9a02-48c3-b8af-ff1ec7463500"
+      "__uuid__": "b7849368-615d-425b-905e-fd0dd008670a"
     },
     "_N$_defaultCacheMode": 0,
     "_N$debugSlots": false,

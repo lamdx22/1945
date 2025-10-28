@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "88f88a7a-ac17-4e25-bcc3-d41661700e0b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 123,
+  "height": 118,
+  "platformSettings": {},
+  "subMetas": {
+    "Wingman_tier1_17": {
+      "ver": "1.0.6",
+      "uuid": "a3cba1c5-5c26-4226-af30-59fc273ed5c0",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "88f88a7a-ac17-4e25-bcc3-d41661700e0b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 123,
+      "height": 118,
+      "rawWidth": 123,
+      "rawHeight": 118,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

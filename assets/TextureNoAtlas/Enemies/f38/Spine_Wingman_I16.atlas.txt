@@ -1,0 +1,90 @@
+
+Spine_Wingman_I16.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 5
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+1_CQ
+  rotate: false
+  xy: 386, 22
+  size: 47, 8
+  orig: 47, 8
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 98, 5
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+2_CQ
+  rotate: false
+  xy: 474, 22
+  size: 33, 8
+  orig: 33, 8
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 194, 5
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+3_CQ
+  rotate: false
+  xy: 386, 2
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 290, 5
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+4_CQ
+  rotate: false
+  xy: 421, 12
+  size: 15, 8
+  orig: 15, 8
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 386, 32
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+5_CQ
+  rotate: false
+  xy: 415, 2
+  size: 19, 8
+  orig: 19, 8
+  offset: 0, 0
+  index: -1
+6_CQ
+  rotate: false
+  xy: 386, 12
+  size: 33, 8
+  orig: 33, 8
+  offset: 0, 0
+  index: -1
+7_CQ
+  rotate: false
+  xy: 435, 22
+  size: 37, 8
+  orig: 37, 8
+  offset: 0, 0
+  index: -1

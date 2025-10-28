@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "489f1b13-e757-4676-a2e2-b9a153e817cd",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Fokker": {
+      "ver": "1.0.6",
+      "uuid": "b1c34f9a-81fb-4ec9-ae8f-621647f17271",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "489f1b13-e757-4676-a2e2-b9a153e817cd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 508,
+      "height": 121,
+      "rawWidth": 512,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b64b14cf-56ff-457a-9022-5c4dd77253be",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Nieuport17": {
+      "ver": "1.0.6",
+      "uuid": "468c881c-5803-4a4f-901f-a59f4a6982b8",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b64b14cf-56ff-457a-9022-5c4dd77253be",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -288,
+      "offsetY": 10.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1468,
+      "height": 103,
+      "rawWidth": 2048,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

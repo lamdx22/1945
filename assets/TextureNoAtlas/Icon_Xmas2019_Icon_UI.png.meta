@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "30d44e91-e07d-4b7e-a5cf-76215d17a479",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 76,
+  "height": 76,
+  "platformSettings": {},
+  "subMetas": {
+    "Icon_Xmas2019_Icon_UI": {
+      "ver": "1.0.6",
+      "uuid": "0f98ad4f-437d-4b66-81d2-f8a74a9056f7",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "30d44e91-e07d-4b7e-a5cf-76215d17a479",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 9,
+      "trimY": 1,
+      "width": 58,
+      "height": 74,
+      "rawWidth": 76,
+      "rawHeight": 76,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

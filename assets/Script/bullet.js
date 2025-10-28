@@ -100,6 +100,9 @@ cc.Class({
             if (this.obj.type == 5) {
                 this.node.scale += 0.1;
             }
+            if (Game.instance.showStore) {
+                PoolPlayerBullet.instance.destroyObject(this.node);
+            }
             if (this.node.y >= cc.view.getFrameSize().height * 2 + 100) {
                 PoolPlayerBullet.instance.destroyObject(this.node);
             }

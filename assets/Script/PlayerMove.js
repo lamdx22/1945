@@ -50,7 +50,7 @@ cc.Class({
             }
             Game.instance.taptap.active = false;
             Game.instance.isDown = true;
-            // Game.instance.hideTapTap();
+            Game.instance.hideTapTap();
             if(!Game.instance.isReady){
                 // Game.instance.startPlayer();
                 Game.instance.isReady = true;

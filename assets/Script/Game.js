@@ -87,8 +87,8 @@ var Game = cc.Class({
         this.haveToDie = false;
         this.typeVersion = 1;
         this.isReady = false;
-        this.hideTapTap();
-        this.taptap.active = false;
+        // this.hideTapTap();
+        // this.taptap.active = false;
         this.score = 0;
         this.curScore = 0;
         this.canFire = true;
@@ -247,7 +247,7 @@ var Game = cc.Class({
         this.text.active = false;
         this.playerMoveScript.setPosition(0, 0);
         // this.enemyManagerScript.create_random_enemy();
-        this.enemyManagerScript.coMy();
+        this.enemyManagerScript.cayThong();
         // this.enemyManagerScript.squad();
         // Game.instance.setSpeedBG(1, 0.1);
     },
@@ -262,7 +262,8 @@ var Game = cc.Class({
         }, 0.5);
         cc.tween(this.player)
             .to(0.5, { position: cc.v2(cc.view.getFrameSize().width, cc.view.getFrameSize().height * 0.4) }, { easing: 'fade' })
-            .to(1, { position: cc.v2(cc.view.getFrameSize().width, cc.view.getFrameSize().height * 2 + 200) }, { easing: 'fade' }).call(() => {
+            .to(1, { position: cc.v2(cc.view.getFrameSize().width, cc.view.getFrameSize().height * 2 + 200) }, { easing: 'fade' })
+            .call(() => {
                 self.player.active = false;
                 self.fade.active = true;
             }).start();
@@ -275,13 +276,15 @@ var Game = cc.Class({
         var self = this;
         var dy = 0.4;
         this.playerMoveScript.playerScript.effectFire.active = false;
+        this.playerMoveScript.playerScript.haoquang.active = true;
 
         if (this._w > this._h) dy = 0.4;
         cc.tween(this.player)
+            .to(1, { position: cc.v2(cc.view.getFrameSize().width, cc.view.getFrameSize().height * dy - 200) }, { easing: 'fade' })
             .to(0.5, { position: cc.v2(cc.view.getFrameSize().width, cc.view.getFrameSize().height * dy) }, { easing: 'fade' })
             .start();
         // if (CONFIG.PlayableAdsType != CONFIG.Adwords)
-        //     this.taptap.active = true;
+            this.taptap.active = true;
         CONFIG.onEndGame();
     },
 

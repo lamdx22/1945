@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e839814c-7c2d-499f-b71a-05b79f5847d0",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Yak3": {
+      "ver": "1.0.6",
+      "uuid": "81c84df2-0ecb-4330-bd1b-f0c8ef343328",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e839814c-7c2d-499f-b71a-05b79f5847d0",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -217.5,
+      "offsetY": -1.5,
+      "trimX": 2,
+      "trimY": 5,
+      "width": 585,
+      "height": 121,
+      "rawWidth": 1024,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

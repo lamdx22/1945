@@ -158,7 +158,7 @@ cc.Class({
                 Game.instance.showEndGame(false);
             }, 2);
         } else {
-            this.haoquang.active = true;
+            // this.haoquang.active = true;
             this.count = 0;
             this.schedule(function () {
                 if (self.count % 2 == 0) {
@@ -170,7 +170,7 @@ cc.Class({
                 if (self.count >= 9) self.node.opacity = 255;
             }, 0.075, 10, 0);
             this.scheduleOnce(() => {
-                self.haoquang.active = false;
+                // self.haoquang.active = false;
             }, 2);
         }
     },
@@ -178,7 +178,7 @@ cc.Class({
     upgradePlayer() {
         if (this.isUpgrade) return;
         this.isUpgrade = true;
-        this.haoquang.active = true;
+        // this.haoquang.active = true;
         this.timeNormal = 0.5;
         this.speedNormal = 30;
         var self = this;
@@ -193,7 +193,7 @@ cc.Class({
         cc.tween(this.node).to(0.5, { scale: 2 }, { easing: 'quintOut' }).to(0.3, { scale: _scale }, { easing: 'linear' })
             .start();
         this.scheduleOnce(() => {
-            self.haoquang.active = false;
+            // self.haoquang.active = false;
         }, 2);
     },
 

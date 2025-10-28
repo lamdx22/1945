@@ -73,7 +73,7 @@ cc.Class({
         if (type == 4) {
             rand = 5;
             this.xoay.active = false;
-            var scl = cc.randomBetween(3, 5);
+            var scl = cc.randomBetween(2.5, 4);
             this.node.scale = scl;
             this.node.angle = cc.randomBetween(10, 360);
         }

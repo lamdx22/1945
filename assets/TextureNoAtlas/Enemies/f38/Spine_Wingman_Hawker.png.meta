@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "52c13489-a328-46e5-96dc-9e235eb0147c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_Wingman_Hawker": {
+      "ver": "1.0.6",
+      "uuid": "9936a160-055a-4377-a839-2d25282b60c6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "52c13489-a328-46e5-96dc-9e235eb0147c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -203,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 614,
+      "height": 124,
+      "rawWidth": 1024,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

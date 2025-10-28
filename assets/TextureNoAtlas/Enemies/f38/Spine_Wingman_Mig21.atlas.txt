@@ -1,0 +1,41 @@
+
+Spine_Wingman_Mig21.png
+size: 512,128
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Right1
+  rotate: false
+  xy: 2, 2
+  size: 81, 115
+  orig: 81, 115
+  offset: 0, 0
+  index: -1
+Right2
+  rotate: false
+  xy: 85, 2
+  size: 81, 115
+  orig: 81, 115
+  offset: 0, 0
+  index: -1
+Right3
+  rotate: false
+  xy: 168, 2
+  size: 81, 115
+  orig: 81, 115
+  offset: 0, 0
+  index: -1
+Right4
+  rotate: false
+  xy: 251, 2
+  size: 81, 115
+  orig: 81, 115
+  offset: 0, 0
+  index: -1
+Right5
+  rotate: false
+  xy: 334, 3
+  size: 81, 114
+  orig: 81, 114
+  offset: 0, 0
+  index: -1

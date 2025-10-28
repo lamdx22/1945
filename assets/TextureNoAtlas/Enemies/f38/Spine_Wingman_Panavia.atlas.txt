@@ -1,0 +1,41 @@
+
+Spine_Wingman_Panavia.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 177, 2
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 352, 2
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 527, 2
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 702, 2
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1

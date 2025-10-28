@@ -1,0 +1,111 @@
+
+Spine_Wingman_Nieuport17.png
+size: 2048,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CQ_MH-6_1a
+  rotate: false
+  xy: 2, 2
+  size: 103, 103
+  orig: 103, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_1b
+  rotate: false
+  xy: 107, 2
+  size: 103, 103
+  orig: 103, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_2a
+  rotate: false
+  xy: 212, 2
+  size: 100, 103
+  orig: 100, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_2b
+  rotate: false
+  xy: 314, 2
+  size: 100, 103
+  orig: 100, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_3a
+  rotate: false
+  xy: 416, 2
+  size: 90, 103
+  orig: 90, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_3b
+  rotate: false
+  xy: 508, 2
+  size: 90, 103
+  orig: 90, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_4a
+  rotate: false
+  xy: 600, 2
+  size: 82, 103
+  orig: 82, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_4b
+  rotate: false
+  xy: 684, 2
+  size: 82, 103
+  orig: 82, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_5a
+  rotate: false
+  xy: 768, 2
+  size: 75, 103
+  orig: 75, 103
+  offset: 0, 0
+  index: -1
+CQ_MH-6_5b
+  rotate: false
+  xy: 845, 2
+  size: 75, 103
+  orig: 75, 103
+  offset: 0, 0
+  index: -1
+Right1
+  rotate: true
+  xy: 922, 54
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1
+Right2
+  rotate: true
+  xy: 1032, 54
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1
+Right3
+  rotate: true
+  xy: 1142, 54
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1
+Right4
+  rotate: true
+  xy: 1252, 54
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1
+Right5
+  rotate: true
+  xy: 1362, 54
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1

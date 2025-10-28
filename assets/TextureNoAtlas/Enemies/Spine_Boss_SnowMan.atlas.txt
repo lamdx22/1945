@@ -1,0 +1,174 @@
+
+Spine_Boss_SnowMan.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 11
+  size: 46, 23
+  orig: 46, 23
+  offset: 0, 0
+  index: -1
+Glass
+  rotate: false
+  xy: 197, 28
+  size: 36, 14
+  orig: 36, 14
+  offset: 0, 0
+  index: -1
+Gun
+  rotate: false
+  xy: 50, 2
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+Gun_light
+  rotate: false
+  xy: 239, 51
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+Hand_L
+  rotate: false
+  xy: 119, 2
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+Hand_R
+  rotate: false
+  xy: 139, 2
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+Hat
+  rotate: false
+  xy: 81, 12
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+Hat_Ball
+  rotate: false
+  xy: 159, 2
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+Hat_FG
+  rotate: false
+  xy: 197, 44
+  size: 40, 18
+  orig: 40, 18
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 121, 33
+  size: 36, 29
+  orig: 36, 29
+  offset: 0, 0
+  index: -1
+Khan
+  rotate: false
+  xy: 2, 36
+  size: 46, 26
+  orig: 46, 26
+  offset: 0, 0
+  index: -1
+Mouth_D
+  rotate: false
+  xy: 119, 20
+  size: 28, 11
+  orig: 28, 11
+  offset: 0, 0
+  index: -1
+Mouth_U
+  rotate: false
+  xy: 191, 16
+  size: 28, 10
+  orig: 28, 10
+  offset: 0, 0
+  index: -1
+Nose1
+  rotate: false
+  xy: 2, 2
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+Nose2
+  rotate: true
+  xy: 170, 21
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+Nose3
+  rotate: false
+  xy: 71, 18
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+Nose4
+  rotate: false
+  xy: 239, 44
+  size: 6, 5
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+Plane_Bot
+  rotate: false
+  xy: 159, 33
+  size: 36, 29
+  orig: 36, 29
+  offset: 0, 0
+  index: -1
+Plane_Top
+  rotate: false
+  xy: 50, 25
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+Plane_Top_Detail
+  rotate: false
+  xy: 177, 4
+  size: 12, 27
+  orig: 12, 27
+  offset: 0, 0
+  index: -1
+Plane_Top_Light
+  rotate: false
+  xy: 235, 36
+  size: 5, 6
+  orig: 5, 6
+  offset: 0, 0
+  index: -1
+Plane_Top_Light2
+  rotate: false
+  xy: 14, 3
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+Rope
+  rotate: true
+  xy: 149, 20
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+Wing
+  rotate: false
+  xy: 81, 34
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1

@@ -95,57 +95,78 @@ var EnemyManager = cc.Class({
     positionCoMy() {
         var w = cc.view.getFrameSize().width;
         var h = cc.view.getFrameSize().height;
-        var stepX = 50;
-        var stepY = -50;
+        var stepX = 70;
+        var stepY = -70;
         var _x = w;
         var _y = -130 + h * 2;
 
-        // const penguinMap = [
-        //     ".............444........",
-        //     "............44444.......",
-        //     "........444444444.......",
-        //     ".......4444444444.......",
-        //     "......444444444444......",
-        //     "......444444444444......",
-        //     ".....44444444444444.....",
-        //     "....444433....334444....",
-        //     "....4443333..3333444....",
-        //     "....4433223..3223344....",
-        //     "....4.32..3..3..23.4....",
-        //     "....4.32..3..3..23.4....",
-        //     ".....133333..333331.....",
-        //     "....111333....333111....",
-        //     "....1111133333311111....",
-        //     "...55111111111111155....",
-        //     "..5521111111111115255...",
-        //     ".5521111111111113555255.",
-        //     "555211111133333333552555",
-        //     "552111111133333333355255",
-        //     "552111333133333333355255",
-        //     "55.533333333333333335.55",
-        //     "...533333333333333335...",
-        //     "...533333333333333335...",
-        //     "....3333333333333333....",
-        //     "....3333333333333333....",
-        //     ".....33443333334433.....",
-        //     "......444433334444......",
-        //     ".......4443333444.......",
-        // ];
-
         const penguinMap = [
-            ".....1.....",
-            ".....11.....",
-            "....1111....",
-            "..1111111..",
-            "...11111...",
-            "..1111111..",
-            "1.1111111.1",
-            "...11111...",
-            "..1111111..",
-            ".111111111.",
-            "1..11111..1",
+            ".....3.....",
+            ".....35.....",
+            "....3553....",
+            "..5355355..",
+            "...55355...",
+            "..5535535..",
+            ".553553555.",
+            "...55355...",
+            "..5535535..",
+            ".553553553.",
+            "55355355355",
             "....111....",
             "...11111...",
+        ];
+
+        // const penguinMap = [
+        //     "......111111",
+        //     "......111111",
+        //     "......222222",
+        //     "......222222",
+        //     "......222222",
+        //     "......222222",
+        //     "...222222222",
+        //     "..2222222222",
+        //     "..2222222222",
+        //     "..2222222222",
+        //     "...22222222.",
+            
+        // ];
+
+        this.COMY = { position: [[]] };
+
+        for (let row = 0; row < penguinMap.length; row++) {
+            const line = penguinMap[row];
+            for (let col = 0; col < line.length; col++) {
+                const ch = line[col];
+                if (ch !== ".") {
+                    this.COMY.position[0].push({
+                        x: _x + (col - line.length / 2) * stepX,
+                        y: _y + row * stepY,
+                        type: parseInt(ch)
+                    });
+                }
+            }
+        }
+    },
+    positionTat() {
+        var w = cc.view.getFrameSize().width;
+        var h = cc.view.getFrameSize().height;
+        var stepX = 70;
+        var stepY = -60;
+        var _x = w;
+        var _y = -130 + h * 2;
+
+        const penguinMap = [
+            "......555555",
+            "......555555",
+            "......222222",
+            "......222222",
+            "......222222",
+            "......222222",
+            "...222222222",
+            "..2222222222",
+            "..2222222222",
+            "..2222222222",
+            "...22222222.",
         ];
 
         this.COMY = { position: [[]] };
@@ -164,55 +185,17 @@ var EnemyManager = cc.Class({
             }
         }
     },
-    positionNoelFace() {
-        const w = cc.view.getFrameSize().width;
-        const h = cc.view.getFrameSize().height;
-        const _x = w;
-        const _y =  h ;
-        const step = 25;
-
-        const pos = [];
-
-        // // 1️⃣ Mũ đỏ
-        // for (let a = -Math.PI / 3; a < Math.PI / 3; a += 0.1) {
-        //     const r = 220;
-        //     pos.push({ x: _x + r * Math.cos(a), y: _y + 400 + r * Math.sin(a), type: 1 });
-        // }
-
-        // // 2️⃣ Viền trắng mũ
-        // for (let a = -Math.PI / 3; a < Math.PI / 3; a += 0.15) {
-        //     const r = 180;
-        //     pos.push({ x: _x + r * Math.cos(a), y: _y + 350 + r * Math.sin(a), type: 2 });
-        // }
-
-        // // 3️⃣ Mặt (đường tròn xanh lá)
-        // for (let a = 0; a < 2 * Math.PI; a += 0.2) {
-        //     const rx = 160, ry = 130;
-        //     pos.push({ x: _x + rx * Math.cos(a), y: _y + 100 + ry * Math.sin(a), type: 3 });
-        // }
-
-        // // 4️⃣ Miệng (cam)
-        // for (let a = Math.PI / 6; a < (5 * Math.PI) / 6; a += 0.2) {
-        //     const r = 90;
-        //     pos.push({ x: _x + r * Math.cos(a), y: _y + 50 + r * Math.sin(a), type: 4 });
-        // }
-
-        // 5️⃣ Mắt (trắng + đen)
-        pos.push({ x: _x - 250, y: _y + 350, type: 2 });
-        pos.push({ x: _x - 280, y: _y + 380, type: 2 });
-        pos.push({ x: _x - 270, y: _y + 410, type: 2 });
-
-        pos.push({ x: _x - 50, y: _y + 150, type: 1 });
-        pos.push({ x: _x + 50, y: _y + 150, type: 1 });
-
-        // 6️⃣ Chóp mũ (trắng)
-        // pos.push({ x: _x + 250, y: _y + 480, type: 2 });
-
-        this.COMY = { position: [pos] };
+    cayThong() {
+        this.positionCoMy();
+        // this.positionCayThong();
+        // this.positionNoelFace();
+        this.count = 0;
+        var bl = 70;
+        this.create_enemy_coMy(bl);
     },
-    coMy() {
-        // this.positionCoMy();
-        this.positionNoelFace();
+
+    tat() {
+        this.positionTat();
         this.count = 0;
         var bl = 70;
         this.create_enemy_coMy(bl);
@@ -245,7 +228,7 @@ var EnemyManager = cc.Class({
                         points = [cc.v2(x, y), cc.v2(element.x, element.y)];
                     }
                     var bl = blood;
-                    self.enemy2(element.type, element.x, element.y, 0, 0.5, 10, bl, true, dstX, dstY, points, i, j, 0.02 * j, 2);
+                    self.enemy2(element.type, element.x, element.y, 0, 0.5, 10, bl, true, dstX, dstY, points, i, j, 0.01 * j, 2, 0.7);
                     self.time_create = 0;
                     self.countEnemy++;
                     // j++;
@@ -259,7 +242,7 @@ var EnemyManager = cc.Class({
         var w = cc.view.getFrameSize().width;
         var h = cc.view.getFrameSize().height;
         var stepX = 30;
-        var stepY = -30;
+        var stepY = -32;
         var _x = w;
         var _y = -130 + h * 2;
 
@@ -279,8 +262,8 @@ var EnemyManager = cc.Class({
             ".....133333..333331.....",
             "....111333....333111....",
             "....1111133333311111....",
-            "...55111111111111155....",
-            "..5521111111111115255...",
+            "...551111111111111155...",
+            "..55211111111111115255..",
             ".5521111111111113555255.",
             "555211111133333333552555",
             "552111111133333333355255",
@@ -323,6 +306,7 @@ var EnemyManager = cc.Class({
         this.dieEnemy = 0;
         this.countEnemy = 0;
         var self = this;
+        var scale = 0.4;
         // var j = 0;
         for (let i = 0; i < this.COMY.position.length; i++) {
             // this.schedule(() => {
@@ -346,7 +330,7 @@ var EnemyManager = cc.Class({
                         points = [cc.v2(x, y), cc.v2(element.x, element.y)];
                     }
                     var bl = blood;
-                    self.enemy2(element.type, element.x, element.y, 0, 0.5, 10, bl, true, dstX, dstY, points, i, j, 0.005 * j, 4);
+                    self.enemy2(element.type, element.x, element.y, 0, 0.5, 10, bl, true, dstX, dstY, points, i, j, 0.001 * j, 2.5, scale);
                     self.time_create = 0;
                     self.countEnemy++;
                     // j++;
@@ -631,10 +615,10 @@ var EnemyManager = cc.Class({
         if (!enemy) return;
         enemy.getComponent('Enemy').setData5(this, x, y, type, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, destroyComplete);
     },
-    enemy2(type, x, y, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, idArr, idInArr, delay, timeBattu) {
+    enemy2(type, x, y, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, idArr, idInArr, delay, timeBattu, scale) {
         var enemy = PoolEnemy.instance.getObject(type);
         if (!enemy) return;
-        enemy.getComponent('Enemy').setData2(this, x, y, type, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, idArr, idInArr, delay, timeBattu);
+        enemy.getComponent('Enemy').setData2(this, x, y, type, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, idArr, idInArr, delay, timeBattu, scale);
     },
     enemy3(type, x, y, isBullet, duration, damage, blood, isAttack, dstX, dstY, id, idArr, idInArr, delay, timeBattu) {
         var enemy = PoolEnemy.instance.getObject(type);
@@ -677,21 +661,23 @@ var EnemyManager = cc.Class({
             Game.instance.lblCoin.string = "" + cc.moneyFomat(Game.instance.score);
         }
     },
-    loadingWave() {
+    async loadingWave() {
         this.countEnemy = 0;
         this.dieEnemy = 0;
         if (this.wave == 3) {
             // this.classic();
             // this.scheduleOnce(() => {
-            // Game.instance.showEndGame2();
+            Game.instance.showEndGame2();
             // }, 2);
             // this.squad();
+            await new Promise(resolve => setTimeout(resolve, 100));
             this.chim_canh_cut();
         } else if (this.wave == 2) {
             // this.create_random_enemy();
             // Game.instance.showEndGame2();
             // this.classic();
-            this.create_random_enemy();
+            // this.create_random_enemy();
+            this.tat();
             // this.squad();
             // this.create_Rotation();
         } else {

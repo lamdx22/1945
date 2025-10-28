@@ -41,7 +41,7 @@ cc.Class({
                 if (Game.instance.countEnemyKilled == 15) {
                     this.manager.create_coin2(3, this.node.x, this.node.y);
                 }
-                var rand = cc.randomBetween(1, 4);
+                var rand = cc.randomBetween(1, 8);
                 if (rand == 2)
                     this.manager.create_coin2(4, this.node.x, this.node.y);
                 this.setDie();
@@ -74,7 +74,7 @@ cc.Class({
         else this.speedY = 6.5;
         this.speedX = 1;
         this.isUp = cc.randomBetween(1, 2) == 1 ? false : true;
-        var scale = cc.randomBetween(20, 40) * 0.1;
+        var scale = cc.randomBetween(10, 15) * 0.1;
         this.node.setScale(scale);
         var bl = blood;
         this.default_blood = blood;
@@ -93,7 +93,7 @@ cc.Class({
     },
 
 
-    setData2(manager, x, y, type, isBullet, duration, damage, blood, isAttack, dstX, dstY, pointt, idArr, idInArr, delay, timeBattu) {
+    setData2(manager, x, y, type, isBullet, duration, damage, blood, isAttack, dstX, dstY, pointt, idArr, idInArr, delay, timeBattu, scale) {
         if (this.seq) this.seq.stop();
         if (this.tweenHC) this.tweenHC.stop();
         this.node.opacity = 255;
@@ -122,7 +122,7 @@ cc.Class({
         this.idInArr = idInArr;
         this.curId = idInArr;
         this.isAttack = isAttack;
-        this.scaleEnemy();
+        this.scaleEnemy(scale);
         var bl = blood;
         this.default_blood = blood;
         this.duration = duration;
@@ -170,6 +170,14 @@ cc.Class({
             this.node.setScale(0.6);
         } else {
             this.node.setScale(0.4);
+        }
+    },
+
+    scaleEnemy(scale) {
+        if (cc.view.getFrameSize().width < cc.view.getFrameSize().height) {
+            this.node.setScale(scale);
+        } else {
+            this.node.setScale(scale - 0.15);
         }
     },
 
@@ -461,18 +469,18 @@ cc.Class({
         }
         else if (this.ENEMY == 2) {
             // this.obj.timeBullet += 0.1;
-            // if (this.isUp) {
-            //     this.node.y -= this.speedY;
-            //     if (this.node.y <= this.defaultY - 10) {
-            //         this.isUp = false;
-            //     }
-            // }
-            // if (!this.isUp) {
-            //     this.node.y += this.speedY;
-            //     if (this.node.y >= this.defaultY + 10) {
-            //         this.isUp = true;
-            //     }
-            // }
+            if (this.isUp) {
+                this.node.y -= this.speedY;
+                if (this.node.y <= this.defaultY - 10) {
+                    this.isUp = false;
+                }
+            }
+            if (!this.isUp) {
+                this.node.y += this.speedY;
+                if (this.node.y >= this.defaultY + 10) {
+                    this.isUp = true;
+                }
+            }
 
             // if (this.obj.timeBullet > 10) {
             //     this.create_bullet_boss();
